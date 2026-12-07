@@ -18,3 +18,8 @@ Ce dépôt est le support du TP5 « SonarQube Cloud + GitHub Actions » (ENIAD, 
 pip install -r requirements.txt
 pytest -v --cov=src --cov-branch --cov-report=term-missing --cov-report=xml:coverage.xml
 ```
+
+## Statut CI
+
+Pipeline GitHub Actions (workflow « CI-Tests et SonarQube ») : activation en cours — premier run en attente d'un runner.
+
