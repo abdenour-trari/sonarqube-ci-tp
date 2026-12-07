@@ -1,3 +1,4 @@
+# CI-Tests et SonarQube — pipeline du TP5 (activation GitHub Actions)
 name: CI-Tests et SonarQube
 
 on:
